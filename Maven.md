@@ -1,8 +1,6 @@
-# Maven 
+## surefire plugin
 
-### surefire plugin
-
-#### How do you install it? 
+### How do you install it? 
 In the pom.xml file, add the following code under `<plugins></plugins>`:
 ```xml
 <!-- https://www.baeldung.com/maven-surefire-plugin -->
@@ -13,6 +11,6 @@ In the pom.xml file, add the following code under `<plugins></plugins>`:
             </plugin>
 ```
 
-#### Where do you find the XML Report
+### Where do you find the XML Report
 
 Under target/surefire-reports, you will find the XML report.
