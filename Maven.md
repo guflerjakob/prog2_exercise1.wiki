@@ -14,12 +14,19 @@ In the pom.xml file, add the following code under `<plugins></plugins>`:
 ### How can you exclude or include Files
 
 ```xml
-<excludes>
+<plugin>
+    <artifactId>maven-surefire-plugin</artifactId>
+    <version>2.22.2</version>
+    <configuration>
+        <excludes>
             <exclude>DataTest.java</exclude>
         </excludes>
         <includes>
+        <!-- By default, surefire automatically includes all test classes whose name starts with Test, or ends with Test, Tests or TestCase.-->
             <include>DataCheck.java</include>
         </includes>
+    </configuration>
+</plugin>
 ```
 
 ### Where do you find the XML Report
