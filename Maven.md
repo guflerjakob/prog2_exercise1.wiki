@@ -11,6 +11,19 @@ In the pom.xml file, add the following code under `<plugins></plugins>`:
             </plugin>
 ```
 
+### How can you exclude or include Files
+
+```xml
+<excludes>
+            <exclude>DataTest.java</exclude>
+        </excludes>
+        <includes>
+            <include>DataCheck.java</include>
+        </includes>
+```
+
 ### Where do you find the XML Report
 
 Under target/surefire-reports, you will find the XML report.
+
+
